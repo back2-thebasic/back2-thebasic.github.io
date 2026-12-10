@@ -15,6 +15,7 @@
         --ink: #242628;
         --muted: #656970;
         --link: #245e92;
+        --link-hover: #103e70;
         --rule: #e3e5e8;
       }
 
@@ -42,6 +43,7 @@
       }
       a:hover,
       a:focus-visible {
+        color: var(--link-hover);
         text-decoration: underline;
       }
       a:focus-visible {
@@ -69,6 +71,7 @@
           "Times New Roman",
           serif;
         letter-spacing: -1.3px;
+        text-align: center;
         margin-bottom: 14px;
       }
       .about p + p {
@@ -237,6 +240,7 @@
         h1 {
           display: flex;
           align-items: center;
+          justify-content: center;
           min-height: 110px;
           padding-right: 120px;
           font-size: clamp(30px, 9vw, 36px);
