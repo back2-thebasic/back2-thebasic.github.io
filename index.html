@@ -154,8 +154,11 @@
       .entry-visual {
         flex: 0 0 23%;
       }
-      .project-image {
+      .project-preview,
+      .project-preview video {
         display: block;
+      }
+      .project-preview video {
         width: 100%;
         height: auto;
         border-radius: 4px;
@@ -343,13 +346,21 @@
         <h2 id="projects-heading">Projects</h2>
         <article class="entry project-entry">
           <div class="entry-visual">
-            <img class="project-image" src="assets/img/orca-pen-spinning.png" alt="ORCA Hand reorienting a pen in simulation" loading="lazy" />
+            <a
+              class="project-preview"
+              href="https://peiqil.com/cs513-orcahand/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="View the ORCA Hand project: a real robotic hand reorienting a cube"
+            >
+              <video width="1280" height="720" autoplay muted loop playsinline poster="assets/img/orca-hand-teaser.jpg" aria-hidden="true">
+                <source src="assets/video/orca-hand-teaser.mp4" type="video/mp4" media="(prefers-reduced-motion: no-preference)" />
+              </video>
+            </a>
           </div>
           <div class="entry-body">
             <h3>
-              <a href="https://github.com/back2-thebasic/Orcahand-Safe-Assembly" target="_blank" rel="noopener noreferrer"
-                >Safe Dexterous Manipulation with ORCA Hand</a
-              >
+              <a href="https://peiqil.com/cs513-orcahand/" target="_blank" rel="noopener noreferrer">Safe Dexterous Manipulation with ORCA Hand</a>
             </h3>
             <p>
               Exploring safe dexterous manipulation with the ORCA Hand using human motion retargeting, reinforcement learning, and safety-aware
