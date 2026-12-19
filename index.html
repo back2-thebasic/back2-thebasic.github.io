@@ -158,6 +158,7 @@
       .project-preview video {
         display: block;
       }
+      .paper-image,
       .project-preview video {
         width: 100%;
         height: auto;
@@ -312,6 +313,20 @@
           font-size: 14px;
         }
       }
+
+      .paper-authors,
+      .paper-venue {
+        font-size: 15px;
+        line-height: 1.5;
+        margin-top: 5px;
+      }
+      .paper-venue {
+        color: var(--muted);
+      }
+      .paper-summary {
+        font-size: 16px;
+        margin-top: 9px;
+      }
     </style>
   </head>
   <body>
@@ -339,6 +354,27 @@
           <li><time datetime="2026-08">Aug 2026</time><span>Start my M.S. in Computer Science at the University of Southern California!</span></li>
           <li><time datetime="2025-11">Nov 2025</time><span>Honored to receive the National Scholarship for Undergraduates (RMB 10,000).</span></li>
         </ul>
+      </section>
+
+      <section class="content-section" aria-labelledby="publications-heading">
+        <h2 id="publications-heading">Publications</h2>
+        <article class="entry project-entry">
+          <div class="entry-visual">
+            <img
+              class="paper-image"
+              src="assets/img/nav-yolo-fig3.png"
+              width="3000"
+              height="2342"
+              alt="Figure 3. Architecture of the lightweight Nav-YOLO object detector"
+            />
+          </div>
+          <div class="entry-body">
+            <h3>Nav-YOLO: A Lightweight and Efficient Object Detection Model for Real-Time Indoor Navigation on Mobile Platforms</h3>
+            <div class="paper-authors"><strong>Cheng Su</strong>, Litao Zhu, Wen Dai, Jin Zhou, Jialiang Wang, Yucheng Mao, and Jiangbing Sun</div>
+            <div class="paper-venue"><em>ISPRS International Journal of Geo-Information</em>, 2025</div>
+            <div class="paper-summary">We developed Nav-YOLO, a lightweight object detector for indoor navigation. It achieves high detection accuracy with low inference latency on mobile devices.</div>
+          </div>
+        </article>
       </section>
 
       <!-- PROJECTS: Update the description and links as the project progresses. -->
